@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Factual Hygiene</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <h1>Factual Hygiene</h1>
+    <p class="tagline">Catch careless factual mistakes before you publish.</p>
+  </header>
+
+  <section id="input-section">
+    <textarea id="text-input" placeholder="Paste the text you want to fact-check…" maxlength="50000"></textarea>
+    <div class="input-row">
+      <button id="check-btn">Check facts</button>
+      <div id="progress-wrap" hidden>
+        <div id="progress-bar"><div id="progress-fill"></div></div>
+        <span id="progress-label"></span>
+      </div>
+      <button id="reset-btn" hidden>New check</button>
+    </div>
+  </section>
+
+  <main id="results" hidden>
+    <section id="text-pane">
+      <h2>Your text</h2>
+      <div id="annotated-text"></div>
+      <div id="unanchored-wrap" hidden>
+        <h3>Claims we couldn't locate in the text</h3>
+        <ul id="unanchored-list"></ul>
+      </div>
+    </section>
+    <aside id="detail-pane">
+      <h2>Claim detail</h2>
+      <div id="detail-empty">Click a highlighted span to see the extracted claim, evidence, and reasoning.</div>
+      <div id="detail-content" hidden></div>
+    </aside>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
